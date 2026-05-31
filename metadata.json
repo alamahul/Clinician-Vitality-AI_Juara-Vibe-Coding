@@ -1,0 +1,6 @@
+{
+  "name": "Clinician Vitality AI",
+  "description": "Burnout Early Warning System based on metadata analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
